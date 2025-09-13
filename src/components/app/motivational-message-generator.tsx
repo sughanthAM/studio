@@ -55,7 +55,7 @@ export function MotivationalMessageGenerator() {
   };
 
   return (
-    <div>
+    <div className="p-6 md:p-8">
       <h2 className="text-2xl font-bold text-center font-headline mb-2">Need a Boost?</h2>
       <p className="text-muted-foreground text-center mb-6">Share your progress and get a personalized motivational message from our AI coach.</p>
       

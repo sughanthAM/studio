@@ -72,7 +72,7 @@ export function WorkoutForm({ setPlanState }: WorkoutFormProps) {
   };
 
   return (
-    <div>
+    <div className="p-6 md:p-8">
       <h2 className="text-2xl font-bold text-center font-headline mb-2">Create Your Workout Plan</h2>
       <p className="text-muted-foreground text-center mb-6">Answer a few questions to get a plan tailored to you.</p>
       <Form {...form}>

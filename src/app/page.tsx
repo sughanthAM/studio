@@ -53,7 +53,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-8 md:py-12">
           <div className="grid grid-cols-1 gap-12">
             <Card className="shadow-lg">
-              <CardContent className="p-6 md:p-8">
+              <CardContent>
                 <WorkoutForm setPlanState={setPlanState} />
               </CardContent>
             </Card>
@@ -65,7 +65,7 @@ export default function Home() {
             <Separator className="my-8" />
             
             <Card>
-              <CardContent className="p-6 md:p-8">
+              <CardContent>
                  <MotivationalMessageGenerator />
               </CardContent>
             </Card>
@@ -74,7 +74,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">
-        © {year ? year : new Date().getFullYear()} FitnessAI. All rights reserved.
+        © {year ? year : ''} FitnessAI. All rights reserved.
       </footer>
     </div>
   );
