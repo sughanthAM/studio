@@ -74,7 +74,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">
-        © {year || ''} FitnessAI. All rights reserved.
+        © {year ? year : new Date().getFullYear()} FitnessAI. All rights reserved.
       </footer>
     </div>
   );
