@@ -53,7 +53,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-8 md:py-12">
           <div className="grid grid-cols-1 gap-12">
             <Card className="shadow-lg">
-              <CardContent>
+              <CardContent className="p-6 md:p-8">
                 <WorkoutForm setPlanState={setPlanState} />
               </CardContent>
             </Card>
