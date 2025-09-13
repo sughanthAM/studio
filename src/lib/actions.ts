@@ -1,4 +1,3 @@
-
 'use server';
 
 import { personalizedWorkoutPlan, PersonalizedWorkoutPlanInput } from '@/ai/flows/personalized-workout-plan';
