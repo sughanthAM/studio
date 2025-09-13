@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 
 import { AppHeader } from '@/components/app/app-header';
@@ -19,6 +19,11 @@ export default function Home() {
   }>({ plan: null, error: null });
   
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-image');
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -69,7 +74,7 @@ export default function Home() {
         </div>
       </main>
       <footer className="py-6 text-center text-sm text-muted-foreground">
-        © {new Date().getFullYear()} FitnessAI. All rights reserved.
+        © {year || new Date().getFullYear()} FitnessAI. All rights reserved.
       </footer>
     </div>
   );
