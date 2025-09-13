@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A person working out in a modern gym setting with a determined look.",
+      "imageUrl": "https://picsum.photos/seed/fitness-hero/1200/600",
+      "imageHint": "fitness workout"
+    }
+  ]
 }
